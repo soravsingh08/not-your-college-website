@@ -1,0 +1,9 @@
+@theme {
+  --color-bgDark: #0B0B0B;
+  --color-neon: #E6FF00;
+  --color-teal: #00C2A8;
+  --color-muted: #9A9A9A;
+
+  --font-inter: "Inter", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+}
